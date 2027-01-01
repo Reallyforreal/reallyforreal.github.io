@@ -1,5 +1,6 @@
 # reallyforreal.github.io
 
-Main page for [Blox Combo Finder](https://reallyforreal.github.io/blox-fruit-finder/).
-Google takes a site's icon and name from this main page, so it carries the icon files and site name.
+This old address forwards to [bloxfruitcombofinder.com](https://bloxfruitcombofinder.com/).
+GitHub Pages can't send a server redirect from here, so `index.html` uses an instant meta refresh.
+Keep the page readable in `robots.txt`, because Google has to open it to see the forward, and keep the `google*.html` file, which proves ownership in Search Console.
 The combo finder itself lives in the `blox-fruit-finder` repo.
